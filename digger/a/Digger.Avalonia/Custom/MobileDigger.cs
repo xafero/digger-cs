@@ -31,8 +31,9 @@ namespace Digger.Avalonia.Custom
 			var w = pc.GetWidth();
 			var h = pc.GetHeight();
 
-			var rw = e.Info.Width * 1d;
-			var rh = e.Info.Height * 1d;
+			var scale = Scale;
+			var rw = (e.Info.Width * 1d) / scale;
+			var rh = (e.Info.Height * 1d) / scale;
 
 			var fw = rw / w;
 			var fh = rh / h;
